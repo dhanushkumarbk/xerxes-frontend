@@ -1,5 +1,5 @@
 // API utility for frontend/backend integration
-export const API_BASE = process.env.REACT_APP_API_BASE || 'http://localhost:8082/api';
+export const API_BASE = process.env.REACT_APP_API_BASE || 'xerxes-api-dwhvdsbddvaqdja4.centralindia-01.azurewebsites.net/api';
 
 export async function registerUser(data) {
   const res = await fetch(`${API_BASE}/register`, {
